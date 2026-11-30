@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T09:42:30.755216+00:00",
+ "fetched_at": "2026-11-30T23:15:39.215517+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -97,18 +97,6 @@
    "summary": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
    "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
    "summary_ms": "Mega Metagross akan berada dalam Mega Raid dari 25 November 2026 jam 6 pagi hingga 1 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 pagi waktu tempatan."
-  },
-  {
-   "slug": "clefable-super-mega-raid-day-2026",
-   "name": "Clefable Super Mega Raid Day",
-   "type": "raid-day",
-   "start": "2026-11-28T14:00:00",
-   "end": "2026-11-28T17:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/clefable-super-mega-raid-day-2026.jpg",
-   "summary": "Mega Clefable makes its Pokémon GO debut during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time!",
-   "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
-   "summary_ms": "Mega Clefable membuat penampilan sulungnya dalam Pokémon GO semasa Clefable Super Mega Raid Day pada Sabtu, 28 November 2026, dari 2:00 p.m. hingga 5:00 p.m. waktu tempatan!"
   },
   {
    "slug": "max-mondays-2026-11-30",
@@ -435,16 +423,16 @@
    "summary_ms": "Pokémon Spotlight Hour akan menampilkan Pokémon yang berbeza dan bonus istimewa selama satu jam pada 6:00 p.m. waktu tempatan. 17 Disember : Pokémon yang ditampilkan ialah Bergmite dan bonus istimewa ialah 2× Evolution XP ."
   },
   {
-   "slug": "raid-day-december-2026",
-   "name": "Raid Day",
+   "slug": "clone-special-raid-day-2026",
+   "name": "Clone Special Raid Day",
    "type": "raid-day",
-   "start": "2026-12-19T14:00:00",
-   "end": "2026-12-19T17:00:00",
+   "start": "2026-12-19T00:00:00",
+   "end": "2026-12-19T23:59:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-   "summary": "The Raid Day event will take place on December 19, 2026 from 2 pm to 5 pm. Stay tuned for more details.",
-   "url": "https://leekduck.com/events/raid-day-december-2026/",
-   "summary_ms": "Acara Raid Day akan berlangsung pada 19 Disember 2026 dari 2 pm hingga 5 pm. Nantikan butiran lanjut."
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
+   "summary": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time.",
+   "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
+   "summary_ms": null
   },
   {
    "slug": "max-mondays-2026-12-21",
