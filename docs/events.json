@@ -1,19 +1,7 @@
 {
- "fetched_at": "2026-12-02T11:13:06.205286+00:00",
+ "fetched_at": "2026-12-03T13:45:09.282487+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
-  {
-   "slug": "season-24-twilight-trails",
-   "name": "Twilight Trails",
-   "type": "season",
-   "start": "2026-09-08T10:00:00",
-   "end": "2026-12-01T10:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg",
-   "summary": "Welcome to Pokémon GO: Twilight Trails! In Pokémon GO, Seasons are periods of time that feature new events, Pokémon debuts, and surprises that all follow a certain theme. As the Seasons change, you may find different Pokémon appearing in your area and hatching from Eggs. Make sure to explore during each in-game Season to collect and train as many different Pokémon as you can! You’ll also enjoy special bonuses as you do.",
-   "url": "https://leekduck.com/events/season-24-twilight-trails/",
-   "summary_ms": "Selamat datang ke Pokémon GO: Twilight Trails! Dalam Pokémon GO, Seasons ialah tempoh masa yang menampilkan acara baharu, kemunculan sulung Pokémon, dan kejutan yang semuanya mengikut tema tertentu. Apabila Seasons berubah, anda mungkin akan menemui Pokémon berbeza muncul di kawasan anda dan menetas dari Eggs. Pastikan anda meneroka semasa setiap Season dalam permainan untuk mengumpul dan melatih seberapa banyak Pokémon berbeza yang anda boleh! Anda juga akan menikmati bonus istimewa semasa melakukannya."
-  },
   {
    "slug": "pokemon-x-adidas-2026",
    "name": "adidas × Pokémon Timed Research",
@@ -25,18 +13,6 @@
    "summary": "Celebrate the adidas × Pokémon collection with Timed Research at participating adidas and retail stores worldwide! Research is available starting September 25, 2026, at 10:00 a.m. local time , through January 15, 2027, at 8:00 p.m. local time .",
    "url": "https://leekduck.com/events/pokemon-x-adidas-2026/",
    "summary_ms": "Raikan koleksi adidas × Pokémon dengan Timed Research di kedai adidas dan kedai runcit yang menyertai di seluruh dunia! Research tersedia bermula 25 September 2026, 10:00 a.m. waktu tempatan, hingga 15 Januari 2027, 8:00 p.m. waktu tempatan ."
-  },
-  {
-   "slug": "go-pass-november-2026",
-   "name": "GO Pass: November",
-   "type": "go-pass",
-   "start": "2026-11-03T10:00:00",
-   "end": "2026-12-01T10:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-11-03-go-pass-november-2026/go-pass-november-2026.jpg",
-   "summary": "Earn PokéCoins and encounter Groudon in GO Pass: November! The GO Pass and GO Pass Deluxe for November will be available from November 3, 2026 at 10:00 am to December 1, 2026 at 10:00 am local time.",
-   "url": "https://leekduck.com/events/go-pass-november-2026/",
-   "summary_ms": "Dapatkan PokéCoins dan temui Groudon dalam GO Pass: November! GO Pass dan GO Pass Deluxe untuk November akan tersedia dari 3 November 2026 jam 10:00 pagi hingga 1 Disember 2026 jam 10:00 pagi waktu tempatan."
   },
   {
    "slug": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
@@ -63,18 +39,6 @@
    "summary_ms": "Pokémon GO dan Duolingo bergabung tenaga! Lakukan sekurang-kurangnya satu pelajaran Duolingo sehari selama tujuh hari untuk dapatkan kod tawaran bagi Timed Research dalam Pokémon GO. Selesaikan penyelidikan itu untuk dapatkan XP, Stardust, dan pertemuan dengan Pikachu, Meowth, Chatot, dan Lucario yang mempunyai Special Background. Duo’s Pokémon Party, misi Duolingo terhad masa, bermula pada Selasa, 17 November 2026, jam 10:00 a.m. JST (Isnin, 16 November, jam 5:00 p.m. PST)."
   },
   {
-   "slug": "twilight-wishes-2026",
-   "name": "Twilight Wishes",
-   "type": "event",
-   "start": "2026-11-24T10:00:00",
-   "end": "2026-11-30T20:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/twilight-wishes-2026.jpg?v2",
-   "summary": "Celebrate Twilight Wishes with Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff! Enjoy increased chances to encounter Shiny Staryu and Shiny Elgyem, event-themed raids and Field Research, and rewards and bonuses from the event GO Pass. Twilight Wishes runs from Tuesday, November 24, at 10:00 a.m. to Monday, November 30, 2026, at 8:00 p.m. local time .",
-   "url": "https://leekduck.com/events/twilight-wishes-2026/",
-   "summary_ms": "Event Twilight Wishes akan berlangsung dari November 24, 2026 hingga November 30, 2026. Nantikan lebih banyak butiran."
-  },
-  {
    "slug": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
    "type": "raid-battles",
@@ -97,18 +61,6 @@
    "summary": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
    "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
    "summary_ms": "Mega Metagross akan berada dalam Mega Raid dari 25 November 2026 jam 6 pagi hingga 1 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 pagi waktu tempatan."
-  },
-  {
-   "slug": "max-mondays-2026-11-30",
-   "name": "Dynamax Cryogonal during Max Monday",
-   "type": "max-mondays",
-   "start": "2026-11-30T06:00:00",
-   "end": "2026-11-30T21:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
-   "summary": "Dynamax Cryogonal may appear in Max Battles from November 30, 2026 through December 6, 2026 . These Dynamax Pokémon may appear in Max Battles throughout this season. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. Power Spots will refresh more frequently. Additional Power Spots will be active on Mondays compared to the rest of the week. Max Battles will rotate to feature different Dynamax Pokémon. On November 30, 2026 , the featured Dynamax Pokémon is Cryogonal . Cryogonal",
-   "url": "https://leekduck.com/events/max-mondays-2026-11-30/",
-   "summary_ms": "Dynamax Cryogonal mungkin muncul dalam Max Battles dari 30 November 2026 hingga 6 Disember 2026 . Dynamax Pokémon ini mungkin muncul dalam Max Battles sepanjang musim ini. Max Battles akan tersedia dari 6:00 a.m. hingga 9:00 p.m. waktu tempatan pada hari Isnin. Power Spots akan dikemas kini dengan lebih kerap. Power Spots tambahan akan aktif pada hari Isnin berbanding hari-hari lain dalam minggu itu. Max Battles akan bergilir untuk menampilkan Dynamax Pokémon yang berbeza. Pada 30 November 2026 , Dynamax Pokémon yang ditampilkan ialah Cryogonal . Cryogonal"
   },
   {
    "slug": "tropical-paradise-2026",
@@ -453,7 +405,7 @@
    "start": "2026-12-22T10:00:00",
    "end": "2026-12-28T20:00:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
    "summary": "The Winter Holiday 2026 event will take place from December 22 to December 28, 2026. Stay tuned for more details.",
    "url": "https://leekduck.com/events/winter-holiday-2026/",
    "summary_ms": "Event Winter Holiday 2026 akan berlangsung dari 22 Disember hingga 28 Disember 2026. Nantikan butiran lanjut."
@@ -822,25 +774,49 @@
    "slug": "pokemon-go-tour-alola-kaohsiung-2027",
    "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
    "type": "pokémon-go-tour",
-   "start": "2027-02-18T16:00:00+00:00",
-   "end": "2027-02-21T15:59:59+00:00",
+   "start": "2027-02-19T01:00:00+00:00",
+   "end": "2027-02-21T09:00:00+00:00",
    "local_time": false,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
    "summary": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 19–21, 2027 Location: Kaohsiung, Taiwan Event hours: To be announced Join fellow Trainers for a real-world Pokémon GO Tour event with special in-person gameplay. Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned! Read the official announcement .",
    "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
    "summary_ms": "Pokémon GO Tour kembali pada Februari 2027 untuk meraikan wilayah Alola daripada Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, dan Pokémon Ultra Moon. Tarikh: 19–21 Februari 2027 Lokasi: Kaohsiung, Taiwan Waktu acara: Akan diumumkan Sertai rakan Trainer untuk acara Pokémon GO Tour dunia sebenar dengan permainan khas secara bersemuka. Tiket untuk pengalaman bersemuka dan acara dalam permainan global akan tersedia pada Musim seterusnya, bersama butiran acara yang lebih lanjut. Nantikan! Baca pengumuman rasmi ."
   },
   {
+   "slug": "ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+   "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+   "type": "pokémon-go-tour",
+   "start": "2027-02-19T09:00:00+00:00",
+   "end": "2027-02-21T11:00:00+00:00",
+   "local_time": false,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
+   "summary": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Kaohsiung experience, with special gameplay, entertainment, and photo opportunities. Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Time: 5:00 p.m. – 7:00 p.m. GMT+8 Add-on ticket price: NT$529 Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Kaohsiung ticket. Add-on tickets are NT$529.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Love River Bay and Pier-2 Art Center during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last.",
+   "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+   "summary_ms": null
+  },
+  {
    "slug": "pokemon-go-tour-alola-los-angeles-2027",
    "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
    "type": "pokémon-go-tour",
-   "start": "2027-02-19T08:00:00+00:00",
-   "end": "2027-02-22T07:59:59+00:00",
+   "start": "2027-02-19T17:00:00+00:00",
+   "end": "2027-02-22T01:00:00+00:00",
    "local_time": false,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-angeles-2027.jpg",
    "summary": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 19–21, 2027 Location: Los Angeles, California Event hours: To be announced Join fellow Trainers for a real-world Pokémon GO Tour event with special in-person gameplay. Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned! Read the official announcement .",
    "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
    "summary_ms": "Pokémon GO Tour kembali pada Februari 2027 untuk meraikan wilayah Alola daripada Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, dan Pokémon Ultra Moon. Tarikh: 19–21 Februari 2027 Lokasi: Los Angeles, California Waktu acara: Akan diumumkan Sertai rakan Trainer lain untuk acara Pokémon GO Tour dunia sebenar dengan gameplay khas secara in-person. Tiket untuk pengalaman in-person dan acara global dalam permainan akan tersedia pada Season seterusnya, bersama lebih banyak butiran acara. Nantikan! Baca pengumuman rasmi ."
+  },
+  {
+   "slug": "ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+   "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+   "type": "pokémon-go-tour",
+   "start": "2027-02-20T02:00:00+00:00",
+   "end": "2027-02-22T04:00:00+00:00",
+   "local_time": false,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
+   "summary": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Los Angeles experience, with special gameplay, entertainment, and photo opportunities. Dates: February 19–21, 2027 Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California Time: 6:00 p.m. – 8:00 p.m. PST Add-on ticket price: US$20 Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Los Angeles ticket. Add-on tickets are US$20.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Rose Bowl Stadium during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last. Check-in: After purchasing your ticket, you will receive a unique pattern code to show event staff. If you are attending the daytime event on the same day, your code is scanned on first entry to Rose Bowl Stadium, and you can stay inside from 5:00 p.m. to 6:00 p.m. local time, when citywide raids are available in the stadium. Trainers arriving for Ultra Night only must pass a security scan before entering.",
+   "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+   "summary_ms": null
   },
   {
    "slug": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition",
@@ -858,10 +834,10 @@
    "slug": "pokemon-go-tour-alola-global-2027",
    "name": "Pokémon GO Tour: Alola - Global 2027",
    "type": "pokémon-go-tour",
-   "start": "2027-02-27T00:00:00",
-   "end": "2027-02-28T23:59:59",
+   "start": "2027-02-27T10:00:00",
+   "end": "2027-02-28T18:00:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
    "summary": "Pokémon GO Tour returns in February 2027 to celebrate the Alola region from Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, and Pokémon Ultra Moon. Dates: February 27–28, 2027 Location: Worldwide Event hours: To be announced Trainers around the world can join the global finale of Pokémon GO Tour 2027. Tickets for the in-person experiences and the global in-game event will be available next Season, along with more event details. Stay tuned! Read the official announcement .",
    "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
    "summary_ms": "Pokémon GO Tour kembali pada Februari 2027 untuk meraikan wilayah Alola daripada Pokémon Sun, Pokémon Moon, Pokémon Ultra Sun, dan Pokémon Ultra Moon. Tarikh: 27–28 Februari 2027 Lokasi: Seluruh dunia Waktu acara: Akan diumumkan Trainer di seluruh dunia boleh menyertai final global Pokémon GO Tour 2027. Tiket untuk pengalaman secara in-person dan acara dalam permainan global akan tersedia pada Season seterusnya, bersama butiran acara yang lebih lanjut. Nantikan! Baca pengumuman rasmi ."
