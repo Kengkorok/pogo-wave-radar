@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T13:45:09.282487+00:00",
+ "fetched_at": "2026-12-04T08:30:38.818160+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -15,18 +15,6 @@
    "summary_ms": "Raikan koleksi adidas × Pokémon dengan Timed Research di kedai adidas dan kedai runcit yang menyertai di seluruh dunia! Research tersedia bermula 25 September 2026, 10:00 a.m. waktu tempatan, hingga 15 Januari 2027, 8:00 p.m. waktu tempatan ."
   },
   {
-   "slug": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-   "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-   "type": "raid-battles",
-   "start": "2026-11-16T06:00:00",
-   "end": "2026-12-01T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/tornadus.jpg",
-   "summary": "Shadow Tornadus (Incarnate Forme) will appear in five-star Shadow Raids every weekend from November 16, 2026 to December 1, 2026.",
-   "url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-   "summary_ms": "Shadow Tornadus (Incarnate Forme) akan muncul dalam Shadow Raid lima bintang setiap hujung minggu dari November 16, 2026 hingga December 1, 2026."
-  },
-  {
    "slug": "duolingo-timed-research-2026",
    "name": "Pokémon GO and Duolingo Timed Research",
    "type": "timed-research",
@@ -37,30 +25,6 @@
    "summary": "Pokémon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokémon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background. Duo’s Pokémon Party, the limited-time Duolingo quest, starts on Tuesday, November 17, 2026, at 10:00 a.m. JST (Monday, November 16, at 5:00 p.m. PST).",
    "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
    "summary_ms": "Pokémon GO dan Duolingo bergabung tenaga! Lakukan sekurang-kurangnya satu pelajaran Duolingo sehari selama tujuh hari untuk dapatkan kod tawaran bagi Timed Research dalam Pokémon GO. Selesaikan penyelidikan itu untuk dapatkan XP, Stardust, dan pertemuan dengan Pikachu, Meowth, Chatot, dan Lucario yang mempunyai Special Background. Duo’s Pokémon Party, misi Duolingo terhad masa, bermula pada Selasa, 17 November 2026, jam 10:00 a.m. JST (Isnin, 16 November, jam 5:00 p.m. PST)."
-  },
-  {
-   "slug": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-11-25T06:00:00",
-   "end": "2026-12-01T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/deoxys-all-formes.jpg",
-   "summary": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), and Deoxys (Speed) will be in five-star raid battles from November 25, 2026 to December 1, 2026. Raid bosses change at 6:00 a.m. local time. Raid Hours There will also be a Raid Hour featuring Deoxys (Normal, Defense, Attack, and Speed Formes) from 6:00 p.m. to 7:00 p.m. local time on November 25.",
-   "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-   "summary_ms": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), dan Deoxys (Speed) akan berada dalam battle raid lima bintang dari 25 November 2026 hingga 1 Disember 2026. Raid boss bertukar pada 6:00 a.m. waktu tempatan. Raid Hour Akan ada juga Raid Hour yang menampilkan Deoxys (Normal, Defense, Attack, dan Speed Formes) dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan pada 25 November."
-  },
-  {
-   "slug": "mega-metagross-in-mega-raids-november-2026",
-   "name": "Mega Metagross in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-11-25T06:00:00",
-   "end": "2026-12-01T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
-   "summary": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
-   "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-   "summary_ms": "Mega Metagross akan berada dalam Mega Raid dari 25 November 2026 jam 6 pagi hingga 1 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 pagi waktu tempatan."
   },
   {
    "slug": "tropical-paradise-2026",
@@ -471,16 +435,16 @@
    "summary_ms": "Pokémon Spotlight Hour akan menampilkan Pokémon yang berbeza dan bonus istimewa selama satu jam pada 6:00 p.m. waktu tempatan. December 24 : Pokémon yang ditampilkan ialah Delibird dan bonus istimewa ialah 2× Catch XP ."
   },
   {
-   "slug": "hatch-day-december-2026",
-   "name": "Hatch Day",
+   "slug": "chingling-hatch-day-2026",
+   "name": "Chingling Hatch Day",
    "type": "event",
    "start": "2026-12-26T11:00:00",
    "end": "2026-12-26T17:00:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-   "summary": "The Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm. Stay tuned for more details.",
-   "url": "https://leekduck.com/events/hatch-day-december-2026/",
-   "summary_ms": "Event Hatch Day akan berlangsung pada December 26, 2026 dari 11 am hingga 5 pm. Nantikan maklumat lanjut."
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
+   "summary": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling! The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time.",
+   "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+   "summary_ms": null
   },
   {
    "slug": "max-mondays-2026-12-28",
@@ -792,7 +756,7 @@
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
    "summary": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Kaohsiung experience, with special gameplay, entertainment, and photo opportunities. Dates: February 19–21, 2027 Location: Love River Bay and Pier-2 Art Center, Kaohsiung, Taiwan Time: 5:00 p.m. – 7:00 p.m. GMT+8 Add-on ticket price: NT$529 Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Kaohsiung ticket. Add-on tickets are NT$529.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Love River Bay and Pier-2 Art Center during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last.",
    "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
-   "summary_ms": null
+   "summary_ms": "Acara malam Pokémon GO Tour kembali lagi! Ultra Night ialah acara malam bertiket yang berlangsung selepas pengalaman siang hari Pokémon GO Tour: Alola – Kaohsiung, dengan gameplay istimewa, hiburan dan peluang bergambar. Tarikh: 19–21 Februari 2027 Lokasi: Love River Bay dan Pier-2 Art Center, Kaohsiung, Taiwan Masa: 5:00 p.m. – 7:00 p.m. GMT+8 Harga tiket tambahan: NT$529 Ultra Night ialah tambahan kepada tiket utama Pokémon GO Tour: Alola – Kaohsiung. Tiket tambahan berharga NT$529.00 (atau harga setara dalam mata wang tempatan anda, serta sebarang cukai dan fi yang berkenaan), dan Trainer boleh beli sehingga tiga tiket, satu untuk setiap malam. Gameplay acara hanya tersedia dalam kawasan Love River Bay dan Pier-2 Art Center pada tarikh dan masa yang tertera pada tiket tambahan anda. Tiket tidak boleh dikembalikan dan tersedia selagi stok masih ada."
   },
   {
    "slug": "pokemon-go-tour-alola-los-angeles-2027",
@@ -816,7 +780,7 @@
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
    "summary": "Pokémon GO Tour’s nighttime event is back! Ultra Night is a ticketed evening event that takes place after the daytime Pokémon GO Tour: Alola – Los Angeles experience, with special gameplay, entertainment, and photo opportunities. Dates: February 19–21, 2027 Location: Rose Bowl Stadium and Brookside Golf Course, Los Angeles, California Time: 6:00 p.m. – 8:00 p.m. PST Add-on ticket price: US$20 Ultra Night is an add-on to a primary Pokémon GO Tour: Alola – Los Angeles ticket. Add-on tickets are US$20.00 (or the equivalent pricing tier in your local currency, plus any applicable taxes and fees), and Trainers can buy up to three, one per night. Event gameplay is only available within Rose Bowl Stadium during the date and time on your add-on ticket. Tickets are nonrefundable and available while supplies last. Check-in: After purchasing your ticket, you will receive a unique pattern code to show event staff. If you are attending the daytime event on the same day, your code is scanned on first entry to Rose Bowl Stadium, and you can stay inside from 5:00 p.m. to 6:00 p.m. local time, when citywide raids are available in the stadium. Trainers arriving for Ultra Night only must pass a security scan before entering.",
    "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
-   "summary_ms": null
+   "summary_ms": "Acara malam Pokémon GO Tour kembali lagi! Ultra Night ialah acara malam bertiket yang berlangsung selepas pengalaman siang hari Pokémon GO Tour: Alola – Los Angeles, dengan gameplay istimewa, hiburan dan peluang bergambar. Tarikh: 19–21 Februari 2027 Lokasi: Rose Bowl Stadium dan Brookside Golf Course, Los Angeles, California Masa: 6:00 p.m. – 8:00 p.m. PST Harga tiket tambahan: US$20 Ultra Night ialah tambahan kepada tiket utama Pokémon GO Tour: Alola – Los Angeles. Tiket tambahan berharga US$20.00 (atau harga setara dalam mata wang tempatan anda, ditambah cukai dan fi yang berkenaan), dan Trainer boleh beli sehingga tiga tiket, satu untuk setiap malam. Gameplay acara hanya tersedia dalam Rose Bowl Stadium pada tarikh dan masa pada tiket tambahan anda. Tiket tidak boleh dikembalikan dan tersedia selagi stok masih ada. Check-in: Selepas membeli tiket anda, anda akan menerima kod corak unik untuk ditunjukkan kepada kakitangan acara. Jika anda menghadiri acara siang hari pada hari yang sama, kod anda akan diimbas semasa kemasukan pertama ke Rose Bowl Stadium, dan anda boleh kekal di dalam dari 5:00 p.m. hingga 6:00 p.m. waktu tempatan, apabila raid seluruh bandar tersedia di stadium. Trainer yang datang khas untuk Ultra Night sahaja mesti melalui imbasan keselamatan sebelum masuk."
   },
   {
    "slug": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition",
