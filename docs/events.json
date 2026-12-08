@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T16:07:39.802783+00:00",
+ "fetched_at": "2026-12-08T05:21:25.409593+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -111,18 +111,6 @@
    "summary_ms": "Shadow Dialga akan muncul dalam Shadow Raid bintang lima dari 2 Disember 2026 hingga 5 Januari 2027."
   },
   {
-   "slug": "gigantamax-inteleon-max-battle-day-2026",
-   "name": "Gigantamax Inteleon Max Battle Day",
-   "type": "max-battles",
-   "start": "2026-12-05T14:00:00",
-   "end": "2026-12-05T17:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-05-gigantamax-inteleon-max-battle-day-2026/gigantamax-inteleon-max-battle-day.jpg",
-   "summary": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time.",
-   "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-   "summary_ms": "<p>Event Gigantamax Inteleon Max Battle Day akan berlangsung pada December 5, 2026 dari 2 pm hingga 5 pm waktu tempatan.</p>"
-  },
-  {
    "slug": "max-mondays-2026-12-07",
    "name": "Dynamax Deino during Max Monday",
    "type": "max-mondays",
@@ -184,7 +172,7 @@
   },
   {
    "slug": "raidhour20261209",
-   "name": "Unannounced Raid Hour",
+   "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
    "type": "raid-hour",
    "start": "2026-12-09T18:00:00",
    "end": "2026-12-09T19:00:00",
@@ -441,7 +429,7 @@
    "start": "2026-12-29T10:00:00",
    "end": "2027-01-04T20:00:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
    "summary": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
    "url": "https://leekduck.com/events/new-years-2027/",
    "summary_ms": "Event Tahun Baru 2027 akan berlangsung dari 29 Disember hingga 4 Januari 2027. Nantikan maklumat lanjut."
