@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T02:52:12.216514+00:00",
+ "fetched_at": "2026-12-09T16:18:10.897227+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -25,18 +25,6 @@
    "summary": "Pokémon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokémon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background. Duo’s Pokémon Party, the limited-time Duolingo quest, starts on Tuesday, November 17, 2026, at 10:00 a.m. JST (Monday, November 16, at 5:00 p.m. PST).",
    "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
    "summary_ms": "Pokémon GO dan Duolingo bergabung tenaga! Lakukan sekurang-kurangnya satu pelajaran Duolingo sehari selama tujuh hari untuk dapatkan kod tawaran bagi Timed Research dalam Pokémon GO. Selesaikan penyelidikan itu untuk dapatkan XP, Stardust, dan pertemuan dengan Pikachu, Meowth, Chatot, dan Lucario yang mempunyai Special Background. Duo’s Pokémon Party, misi Duolingo terhad masa, bermula pada Selasa, 17 November 2026, jam 10:00 a.m. JST (Isnin, 16 November, jam 5:00 p.m. PST)."
-  },
-  {
-   "slug": "tropical-paradise-2026",
-   "name": "Tropical Paradise",
-   "type": "event",
-   "start": "2026-12-01T10:00:00",
-   "end": "2026-12-07T20:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/tropical-paradise-2026.jpg",
-   "summary": "Pyukumuku makes its Pokémon GO debut, and Mega Slowbro can reach the Super Max Mega Level for the first time! Enjoy event-themed wild encounters, raids, and Field Research, plus rewards and bonuses from the event GO Pass. Tropical Paradise runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time .",
-   "url": "https://leekduck.com/events/tropical-paradise-2026/",
-   "summary_ms": "Event Tropical Paradise akan berlangsung dari 1 Disember hingga 7 Disember 2026. Nantikan maklumat lanjut."
   },
   {
    "slug": "go-pass-december-2026",
@@ -178,7 +166,7 @@
    "end": "2026-12-09T19:00:00",
    "local_time": true,
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
-   "summary": "A Raid Hour is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured raid boss has not been announced yet. During this hour there will be an increased number of five-star raids.",
+   "summary": "A Raid Hour featuring Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
    "url": "https://leekduck.com/events/raidhour20261209/",
    "summary_ms": "Raid Hour dijadualkan dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan. Raid boss yang ditampilkan belum diumumkan lagi. Sepanjang jam ini, bilangan raid lima bintang akan meningkat."
   },
@@ -334,7 +322,7 @@
    "end": "2026-12-28T20:00:00",
    "local_time": true,
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-   "summary": "The Winter Holiday 2026 event will take place from December 22 to December 28, 2026. Stay tuned for more details.",
+   "summary": "Celebrate Winter Holiday with Tangela, Tangrowth, Paldean Wooper, and Clodsire wearing holiday attire! Shiny Rolycoly debuts, Mega Glalie can reach Super Max Level, and an event GO Pass offers rewards and milestone bonuses. The event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time .",
    "url": "https://leekduck.com/events/winter-holiday-2026/",
    "summary_ms": "Event Winter Holiday 2026 akan berlangsung dari 22 Disember hingga 28 Disember 2026. Nantikan butiran lanjut."
   },
@@ -430,7 +418,7 @@
    "end": "2027-01-04T20:00:00",
    "local_time": true,
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
-   "summary": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details.",
+   "summary": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event! Choose a branching Timed Research path, battle costumed Pokémon in one-star raids, hatch baby Pokémon from 2 km Eggs, and enjoy a higher guaranteed Lucky trade limit. The event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time .",
    "url": "https://leekduck.com/events/new-years-2027/",
    "summary_ms": "Event Tahun Baru 2027 akan berlangsung dari 29 Disember hingga 4 Januari 2027. Nantikan maklumat lanjut."
   },
