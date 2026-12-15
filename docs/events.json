@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T17:10:08.645746+00:00",
+ "fetched_at": "2026-12-15T13:26:36.729174+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -121,18 +121,6 @@
    "summary": "Explore by starlight during the Geminids meteor shower for a chance to encounter Minior in Pokémon GO! This Minior Shower runs from December 11, 2026 at 5:00 p.m. to December 16, 2026 at 11:59 p.m. local time .",
    "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
    "summary_ms": "Jelajah di bawah cahaya bintang semasa hujan meteor Geminids untuk peluang bertemu Minior dalam Pokémon GO! Minior Shower ini berlangsung dari December 11, 2026 at 5:00 p.m. hingga December 16, 2026 at 11:59 p.m. waktu tempatan ."
-  },
-  {
-   "slug": "december-communityday2026",
-   "name": "December Community Day 2026",
-   "type": "community-day",
-   "start": "2026-12-12T14:00:00",
-   "end": "2026-12-13T17:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
-   "summary": "Pokémon from Community Days in 2026 return for an end of the year celebration! The year is nearly behind us, which means it’s time to reflect on all the fun everyone had during this year’s Community Days. If you missed any, now’s your chance to catch up! The last Community Day of 2026 will take place over two days— Saturday, December 12, 2026, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time . Note: The only difference between Day 1 and Day 2 are the Pokémon appearing more frequently in the wild.",
-   "url": "https://leekduck.com/events/december-communityday2026/",
-   "summary_ms": "Acara Community Day Disember akan berlangsung pada 12 Disember dan 13 Disember 2026 dari jam 2 petang hingga 5 petang setiap hari. Nantikan maklumat lanjut."
   },
   {
    "slug": "max-mondays-2026-12-14",
@@ -417,10 +405,34 @@
    "start": "2027-01-02T14:00:00",
    "end": "2027-01-02T17:00:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/marchcd.jpg",
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
    "summary": "The January Community Day Classic event will take place on January 2, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
    "url": "https://leekduck.com/events/january-communitydayclassic2027/",
    "summary_ms": "Acara January Community Day Classic akan berlangsung pada January 2, 2027 dari 2 pm hingga 5 pm. Nantikan butiran lanjut."
+  },
+  {
+   "slug": "max-mondays-2027-01-04",
+   "name": "Dynamax Roggenrola during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-04T06:00:00",
+   "end": "2027-01-04T21:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+   "summary": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. Power Spots will refresh more frequently. Additional Power Spots will be active on Mondays compared to the rest of the week. Max Battles will rotate to feature different Dynamax Pokémon. Roggenrola",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-04/",
+   "summary_ms": null
+  },
+  {
+   "slug": "winter-marathon-warming-up-2027",
+   "name": "Winter Marathon: Warming Up",
+   "type": "event",
+   "start": "2027-01-05T10:00:00",
+   "end": "2027-01-11T20:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+   "summary": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details.",
+   "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+   "summary_ms": null
   },
   {
    "slug": "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition",
@@ -435,6 +447,54 @@
    "summary_ms": "The Great League: Mega Edition dan Fighting Cup: Great League Edition akan berlangsung dari January 5, 2027, pukul 1:00 p.m. hingga January 12, 2027, pukul 1:00 p.m. PT. Pokémon dalam Great League: Mega Edition mesti berada pada atau di bawah 1,500 CP untuk menyertai. Pokémon yang telah Mega-Evolved dibenarkan. Pokémon dalam Fighting Cup: Great League Edition mesti berada pada atau di bawah 1,500 CP untuk menyertai. Hanya Pokémon jenis Fighting sahaja yang layak. Pokémon jenis Flying, Psychic, dan Ghost tidak layak."
   },
   {
+   "slug": "mega-latios-in-mega-raids-january-2027",
+   "name": "Mega Latios in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-06T06:00:00",
+   "end": "2027-01-12T22:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-latios-mega-latias.jpg",
+   "summary": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027. Raid bosses change at 6:00 a.m. local time. Raid Hour Mega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time.",
+   "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+   "summary_ms": null
+  },
+  {
+   "slug": "shadow-palkia-in-shadow-raids-january-2027",
+   "name": "Shadow Palkia in Shadow Raids",
+   "type": "raid-battles",
+   "start": "2027-01-06T06:00:00",
+   "end": "2027-02-02T22:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/palkiaraid.jpg",
+   "summary": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027.",
+   "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+   "summary_ms": null
+  },
+  {
+   "slug": "raidhour20270106",
+   "name": "Mega Latios Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-06T18:00:00",
+   "end": "2027-01-06T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+   "summary": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+   "url": "https://leekduck.com/events/raidhour20270106/",
+   "summary_ms": null
+  },
+  {
+   "slug": "pokemonspotlighthour2027-01-07",
+   "name": "Machop Spotlight Hour",
+   "type": "pokémon-spotlight-hour",
+   "start": "2027-01-07T18:00:00",
+   "end": "2027-01-07T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+   "summary": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy .",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+   "summary_ms": null
+  },
+  {
    "slug": "super-mega-raid-day-january-2027",
    "name": "Super Mega Raid Day",
    "type": "raid-day",
@@ -445,6 +505,18 @@
    "summary": "The Super Mega Raid Day event will take place on January 9, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
    "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
    "summary_ms": "<p>Event Super Mega Raid Day akan berlangsung pada January 9, 2027 dari 2 pm hingga 5 pm. Nantikan lebih banyak butiran.</p>"
+  },
+  {
+   "slug": "max-mondays-2027-01-11",
+   "name": "Dynamax Slowpoke during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-11T06:00:00",
+   "end": "2027-01-11T21:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+   "summary": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. Power Spots will refresh more frequently. Additional Power Spots will be active on Mondays compared to the rest of the week. Max Battles will rotate to feature different Dynamax Pokémon. Slowpoke",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-11/",
+   "summary_ms": null
   },
   {
    "slug": "choose-your-path-daydream-destinations-2027-01-12",
@@ -471,6 +543,42 @@
    "summary_ms": "The Ultra League: Mega Edition dan Jungle Cup: Great League Edition akan berlangsung dari January 12, 2027, at 1:00 p.m. hingga January 19, 2027, at 1:00 p.m. PT. Pokémon Ultra League: Mega Edition mesti berada pada atau di bawah 2,500 CP untuk menyertai. Pokémon yang telah Mega-Evolved dibenarkan. Pokémon Jungle Cup: Great League Edition mesti berada pada atau di bawah 1,500 CP untuk menyertai. Hanya Pokémon jenis Normal-, Grass-, Electric-, Bug-, Flying-, Poison-, Ground-, dan Dark- sahaja yang layak."
   },
   {
+   "slug": "mega-latias-in-mega-raids-january-2027",
+   "name": "Mega Latias in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-13T06:00:00",
+   "end": "2027-01-19T22:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-latios-mega-latias.jpg",
+   "summary": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027. Raid bosses change at 6:00 a.m. local time. Raid Hour Mega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time.",
+   "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+   "summary_ms": null
+  },
+  {
+   "slug": "raidhour20270113",
+   "name": "Mega Latias Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-13T18:00:00",
+   "end": "2027-01-13T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+   "summary": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour.",
+   "url": "https://leekduck.com/events/raidhour20270113/",
+   "summary_ms": null
+  },
+  {
+   "slug": "pokemonspotlighthour2027-01-14",
+   "name": "Shroomish Spotlight Hour",
+   "type": "pokémon-spotlight-hour",
+   "start": "2027-01-14T18:00:00",
+   "end": "2027-01-14T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+   "summary": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust .",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+   "summary_ms": null
+  },
+  {
    "slug": "january-communityday2027",
    "name": "January Community Day",
    "type": "community-day",
@@ -481,6 +589,30 @@
    "summary": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
    "url": "https://leekduck.com/events/january-communityday2027/",
    "summary_ms": "Acara Community Day Januari akan berlangsung pada 16 Januari 2027 dari 2 pm hingga 5 pm. Nantikan butiran lanjut."
+  },
+  {
+   "slug": "max-mondays-2027-01-18",
+   "name": "Dynamax Mareanie during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-18T06:00:00",
+   "end": "2027-01-18T21:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+   "summary": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. Power Spots will refresh more frequently. Additional Power Spots will be active on Mondays compared to the rest of the week. Max Battles will rotate to feature different Dynamax Pokémon. Mareanie",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-18/",
+   "summary_ms": null
+  },
+  {
+   "slug": "gone-fishing-2027",
+   "name": "Gone Fishing",
+   "type": "event",
+   "start": "2027-01-19T10:00:00",
+   "end": "2027-01-25T20:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
+   "summary": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details.",
+   "url": "https://leekduck.com/events/gone-fishing-2027/",
+   "summary_ms": null
   },
   {
    "slug": "gbl-daydream-destinations_master-league-mega-edition_master-league",
@@ -495,6 +627,54 @@
    "summary_ms": "Master League: Mega Edition dan Master League akan berlangsung dari 19 Januari 2027, pukul 1:00 tengah hari hingga 26 Januari 2027, pukul 1:00 tengah hari PT. Para Trainer juga akan menerima 4× Stardust daripada ganjaran kemenangan (ini tidak termasuk ganjaran hujung set). Master League: Mega Edition Tiada had CP. Pokémon yang telah Mega-Evolved dibenarkan. Master League Semua Pokémon layak."
   },
   {
+   "slug": "mega-mawile-in-mega-raids-january-2027",
+   "name": "Mega Mawile in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-20T06:00:00",
+   "end": "2027-01-26T22:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
+   "summary": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027. Raid bosses change at 6:00 a.m. local time.",
+   "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+   "summary_ms": null
+  },
+  {
+   "slug": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+   "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2027-01-20T06:00:00",
+   "end": "2027-01-26T22:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/ultrabonusbeasts.jpg",
+   "summary": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027. Raid bosses change at 6:00 a.m. local time. Raid Hour Raikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time.",
+   "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+   "summary_ms": null
+  },
+  {
+   "slug": "raidhour20270120",
+   "name": "Raikou, Entei, and Suicune Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-20T18:00:00",
+   "end": "2027-01-20T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+   "summary": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+   "url": "https://leekduck.com/events/raidhour20270120/",
+   "summary_ms": null
+  },
+  {
+   "slug": "pokemonspotlighthour2027-01-21",
+   "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+   "type": "pokémon-spotlight-hour",
+   "start": "2027-01-21T18:00:00",
+   "end": "2027-01-21T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+   "summary": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP .",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+   "summary_ms": null
+  },
+  {
    "slug": "max-battle-day-january-2027",
    "name": "Max Battle Day",
    "type": "max-battles",
@@ -505,6 +685,18 @@
    "summary": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
    "url": "https://leekduck.com/events/max-battle-day-january-2027/",
    "summary_ms": "Acara Max Battle Day akan berlangsung pada 23 Januari 2027 dari 2 pm hingga 5 pm. Nantikan butiran lanjut."
+  },
+  {
+   "slug": "max-mondays-2027-01-25",
+   "name": "Dynamax Trapinch during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-25T06:00:00",
+   "end": "2027-01-25T21:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
+   "summary": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027 . During Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. Power Spots will refresh more frequently. Additional Power Spots will be active on Mondays compared to the rest of the week. Max Battles will rotate to feature different Dynamax Pokémon. Trapinch",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-25/",
+   "summary_ms": null
   },
   {
    "slug": "choose-your-path-daydream-destinations-2027-01-26",
@@ -529,6 +721,54 @@
    "summary": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from January 26, 2027, at 1:00 p.m. to February 2, 2027, at 1:00 p.m. PT. Trainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards). Great League: Mega Edition Pokémon must be at or below 1,500 CP to enter. Mega-Evolved Pokémon are allowed. Ultra League: Mega Edition Pokémon must be at or below 2,500 CP to enter. Mega-Evolved Pokémon are allowed. Master League: Mega Edition No CP limit. Mega-Evolved Pokémon are allowed.",
    "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
    "summary_ms": "Great League: Mega Edition, Ultra League: Mega Edition, dan Master League: Mega Edition akan berlangsung dari 26 Januari 2027, 1:00 p.m. hingga 2 Februari 2027, 1:00 p.m. PT. Trainer juga akan menerima 4× Stardust daripada ganjaran kemenangan (ini tidak termasuk ganjaran hujung set). Pokémon Great League: Mega Edition mesti pada atau di bawah 1,500 CP untuk menyertai. Pokémon Mega-Evolved dibenarkan. Pokémon Ultra League: Mega Edition mesti pada atau di bawah 2,500 CP untuk menyertai. Pokémon Mega-Evolved dibenarkan. Master League: Mega Edition Tiada had CP. Pokémon Mega-Evolved dibenarkan."
+  },
+  {
+   "slug": "mega-steelix-in-mega-raids-january-2027",
+   "name": "Mega Steelix in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-27T06:00:00",
+   "end": "2027-02-02T22:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
+   "summary": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027. Raid bosses change at 6:00 a.m. local time.",
+   "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+   "summary_ms": null
+  },
+  {
+   "slug": "reshiram-in-5-star-raid-battles-january-2027",
+   "name": "Reshiram in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2027-01-27T06:00:00",
+   "end": "2027-02-02T22:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/reshiram.jpg",
+   "summary": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027. Raid bosses change at 6:00 a.m. local time. Raid Hour Reshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time.",
+   "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+   "summary_ms": null
+  },
+  {
+   "slug": "raidhour20270127",
+   "name": "Reshiram Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-27T18:00:00",
+   "end": "2027-01-27T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
+   "summary": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour.",
+   "url": "https://leekduck.com/events/raidhour20270127/",
+   "summary_ms": null
+  },
+  {
+   "slug": "pokemonspotlighthour2027-01-28",
+   "name": "Stunky Spotlight Hour",
+   "type": "pokémon-spotlight-hour",
+   "start": "2027-01-28T18:00:00",
+   "end": "2027-01-28T19:00:00",
+   "local_time": true,
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/pokemonspotlighthour.jpg",
+   "summary": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP .",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+   "summary_ms": null
   },
   {
    "slug": "super-mega-raid-day-january-30-2027",
