@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T06:45:30.062107+00:00",
+ "fetched_at": "2026-12-16T17:52:21.502181+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -142,7 +142,7 @@
    "end": "2026-12-21T20:00:00",
    "local_time": true,
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-   "summary": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks! During a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore , Catch , or Battle . Your choice will shape the Timed Research tasks and bonuses throughout the week. You may have different research opportunities than other Trainers.",
+   "summary": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks! Trainers may receive the weekly or daily version. Choose Explore , Catch , or Battle to determine your Timed Research tasks and bonus.",
    "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
    "summary_ms": "Choose Your Path Timed Research memberi anda kebebasan untuk meneroka Pokémon GO dengan cara anda sendiri sepanjang minggu bukan acara! Sepanjang minggu Choose Your Path Timed Research, anda boleh memilih salah satu daripada tiga laluan: Explore , Catch , atau Battle . Pilihan anda akan menentukan tugasan dan bonus Timed Research sepanjang minggu itu. Anda mungkin mendapat peluang penyelidikan yang berbeza daripada Trainer lain."
   },
@@ -156,7 +156,7 @@
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/winter-timed-research.jpg",
    "summary": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day . Pokémon GO announced a total of 540,000 XP across 20 days. Complete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day .",
    "url": "https://leekduck.com/events/earn-xp-every-day/",
-   "summary_ms": null
+   "summary_ms": "Lengkapkan Timed Research harian dalam tab Events untuk dapatkan sehingga 27,000 XP sehari . Pokémon GO mengumumkan jumlah keseluruhan 540,000 XP sepanjang 20 hari. Selesaikan tugasan setiap hari dan tebus ganjaran sebelum 10:00 a.m. waktu tempatan keesokan harinya ."
   },
   {
    "slug": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
@@ -324,7 +324,7 @@
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/winter-timed-research.jpg",
    "summary": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news. Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
    "url": "https://leekduck.com/events/holiday-gift-timed-research/",
-   "summary_ms": null
+   "summary_ms": "Log masuk ke Pokémon GO pada Jumaat, December 25, 2026 , untuk menerima Holiday Gift Timed Research yang diumumkan dalam berita dalam permainan. Selesaikan penyelidikan dan tuntut ganjaran anda sebelum Isnin, December 28, 2026, pada 8:00 p.m. waktu tempatan ."
   },
   {
    "slug": "chingling-hatch-day-2026",
@@ -430,7 +430,7 @@
    "end": "2027-01-02T17:00:00",
    "local_time": true,
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
-   "summary": "The January Community Day Classic event will take place on January 2, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+   "summary": "Treecko, the Wood Gecko Pokémon, will be featured during January Community Day Classic! The event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
    "url": "https://leekduck.com/events/january-communitydayclassic2027/",
    "summary_ms": "Acara January Community Day Classic akan berlangsung pada January 2, 2027 dari 2 pm hingga 5 pm. Nantikan butiran lanjut."
   },
@@ -610,7 +610,7 @@
    "end": "2027-01-16T17:00:00",
    "local_time": true,
    "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
-   "summary": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
+   "summary": "Charcadet, the Fire Child Pokémon, is the featured Pokémon for January Community Day. The event takes place on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time .",
    "url": "https://leekduck.com/events/january-communityday2027/",
    "summary_ms": "Acara Community Day Januari akan berlangsung pada 16 Januari 2027 dari 2 pm hingga 5 pm. Nantikan butiran lanjut."
   },
