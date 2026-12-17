@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T18:17:22.474368+00:00",
+ "fetched_at": "2026-12-17T22:23:47.422373+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -61,30 +61,6 @@
    "summary": "Shadow Dialga will appear in five-star Shadow Raids from December 2, 2026 to January 5, 2027.",
    "url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
    "summary_ms": "Shadow Dialga akan muncul dalam Shadow Raid bintang lima dari 2 Disember 2026 hingga 5 Januari 2027."
-  },
-  {
-   "slug": "mega-gengar-in-mega-raids-december-2026",
-   "name": "Mega Gengar in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-12-09T06:00:00",
-   "end": "2026-12-15T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
-   "summary": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
-   "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-   "summary_ms": "Mega Gengar akan berada dalam Mega Raid dari 9 Disember 2026 jam 6 pagi hingga 15 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 a.m. waktu tempatan."
-  },
-  {
-   "slug": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
-   "name": "Pokémon Champions Celebration 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-12-09T06:00:00",
-   "end": "2026-12-15T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-   "summary": "As part of the Pokémon Champions Celebration Event , Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will have scheduled appearances in five-star raid battles from December 9, 2026 to December 15, 2026. They are part of the Seasonal rotation; the daily schedule has not been announced yet. The Special Background will only be available for the duration of the Pokémon Champions Celebration Event, which ends on December 14 at 8:00 p.m. local time. Raid bosses change at 6:00 a.m. local time. Raid Hours There will also be a Raid Hour from 6:00 p.m. to 7:00 p.m. local time on December 9.",
-   "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-   "summary_ms": "Sebagai sebahagian daripada Acara Sambutan Juara Pokémon, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, dan Regidrago akan mempunyai kemunculan berjadual dalam pertempuran raid bintang lima dari 9 Disember 2026 hingga 15 Disember 2026. Mereka adalah sebahagian daripada rotasi Bermusim; jadual harian belum diumumkan lagi. Latar Belakang Istimewa hanya akan tersedia sepanjang tempoh Acara Sambutan Juara Pokémon, yang berakhir pada 14 Disember jam 8:00 malam waktu tempatan. Bos raid bertukar pada 6:00 pagi waktu tempatan. Waktu Raid Akan ada juga Waktu Raid dari 6:00 petang hingga 7:00 petang waktu tempatan pada 9 Disember."
   },
   {
    "slug": "minior-showers-geminids-2026",
@@ -483,16 +459,16 @@
    "summary_ms": "Machop akan muncul dengan lebih kerap di alam liar dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan pada January 7. Bonus istimewa ialah 2× Transfer Candy ."
   },
   {
-   "slug": "super-mega-raid-day-january-2027",
-   "name": "Super Mega Raid Day",
+   "slug": "froslass-super-mega-raid-day-2027",
+   "name": "Froslass Super Mega Raid Day",
    "type": "raid-day",
    "start": "2027-01-09T14:00:00",
    "end": "2027-01-09T17:00:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-   "summary": "The Super Mega Raid Day event will take place on January 9, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
-   "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-   "summary_ms": "<p>Event Super Mega Raid Day akan berlangsung pada January 9, 2027 dari 2 pm hingga 5 pm. Nantikan lebih banyak butiran.</p>"
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
+   "summary": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!",
+   "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+   "summary_ms": null
   },
   {
    "slug": "max-mondays-2027-01-11",
