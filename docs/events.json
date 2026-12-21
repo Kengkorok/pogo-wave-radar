@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T17:06:45.503014+00:00",
+ "fetched_at": "2026-12-21T23:45:57.039690+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -121,18 +121,6 @@
    "summary": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
    "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
    "summary_ms": "Mega Skarmory akan berada dalam Mega Raids dari 16 Disember 2026 jam 6 pagi hingga 22 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 pagi waktu tempatan."
-  },
-  {
-   "slug": "clone-special-raid-day-2026",
-   "name": "Clone Special Raid Day",
-   "type": "raid-day",
-   "start": "2026-12-19T00:00:00",
-   "end": "2026-12-19T23:59:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-   "summary": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time.",
-   "url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-   "summary_ms": "Armored Mewtwo dan Clone Pokémon kembali semasa Clone Special Raid Day pada 19 Disember 2026! Event sepanjang hari ini menampilkan Clone Pokémon dalam raid dan Armored Mewtwo dari 2:00 p.m. hingga 5:00 p.m. waktu tempatan."
   },
   {
    "slug": "max-mondays-2026-12-21",
@@ -627,16 +615,16 @@
    "summary_ms": "Goldeen, Remoraid, dan Finneon akan muncul dengan lebih kerap di alam liar dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan pada January 21. Bonus istimewa ialah 2× Evolution XP ."
   },
   {
-   "slug": "max-battle-day-january-2027",
-   "name": "Max Battle Day",
+   "slug": "gigantamax-toxtricity-max-battle-day-2027",
+   "name": "Gigantamax Toxtricity Max Battle Day",
    "type": "max-battles",
    "start": "2027-01-23T14:00:00",
    "end": "2027-01-23T17:00:00",
    "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/events-default-img.jpg",
-   "summary": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details.",
-   "url": "https://leekduck.com/events/max-battle-day-january-2027/",
-   "summary_ms": "Acara Max Battle Day akan berlangsung pada 23 Januari 2027 dari 2 pm hingga 5 pm. Nantikan butiran lanjut."
+   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
+   "summary": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time.",
+   "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+   "summary_ms": null
   },
   {
    "slug": "max-mondays-2027-01-25",
