@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T07:44:58.542159+00:00",
+ "fetched_at": "2026-12-23T15:39:56.693472+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -63,18 +63,6 @@
    "summary_ms": "Shadow Dialga akan muncul dalam Shadow Raid bintang lima dari 2 Disember 2026 hingga 5 Januari 2027."
   },
   {
-   "slug": "choose-your-path-daydream-destinations-2026-12-15",
-   "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-   "type": "choose-your-path",
-   "start": "2026-12-15T10:00:00",
-   "end": "2026-12-21T20:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-   "summary": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks! Trainers may receive the weekly or daily version. Choose Explore , Catch , or Battle to determine your Timed Research tasks and bonus.",
-   "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-   "summary_ms": "Choose Your Path Timed Research memberi anda kebebasan untuk meneroka Pokémon GO dengan cara anda sendiri sepanjang minggu bukan acara! Sepanjang minggu Choose Your Path Timed Research, anda boleh memilih salah satu daripada tiga laluan: Explore , Catch , atau Battle . Pilihan anda akan menentukan tugasan dan bonus Timed Research sepanjang minggu itu. Anda mungkin mendapat peluang penyelidikan yang berbeza daripada Trainer lain."
-  },
-  {
    "slug": "earn-xp-every-day",
    "name": "Earn XP Every Day",
    "type": "timed-research",
@@ -121,18 +109,6 @@
    "summary": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
    "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
    "summary_ms": "Mega Skarmory akan berada dalam Mega Raids dari 16 Disember 2026 jam 6 pagi hingga 22 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 pagi waktu tempatan."
-  },
-  {
-   "slug": "max-mondays-2026-12-21",
-   "name": "Dynamax Alolan Sandshrew during Max Monday",
-   "type": "max-mondays",
-   "start": "2026-12-21T06:00:00",
-   "end": "2026-12-21T21:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
-   "summary": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026 . These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. Power Spots will refresh more frequently. Additional Power Spots will be active on Mondays compared to the rest of the week. Max Battles will rotate to feature different Dynamax Pokémon. On December 21, 2026 , the featured Dynamax Pokémon is Alolan Sandshrew . Alolan Sandshrew",
-   "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-   "summary_ms": "Dynamax Alolan Sandshrew mungkin muncul dalam Max Battles dari December 21, 2026 hingga December 27, 2026 . Dynamax Pokémon ini mungkin muncul dalam Max Battles sepanjang Daydream Destinations. Max Battles akan tersedia dari 6:00 a.m. hingga 9:00 p.m. waktu tempatan pada hari Isnin. Power Spots akan dikemas kini dengan lebih kerap. Power Spots tambahan akan aktif pada hari Isnin berbanding hari-hari lain dalam seminggu. Max Battles akan bergilir untuk menampilkan Dynamax Pokémon yang berbeza. Pada December 21, 2026 , Dynamax Pokémon yang ditampilkan ialah Alolan Sandshrew . Alolan Sandshrew"
   },
   {
    "slug": "winter-holiday-2026",
