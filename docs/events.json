@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T08:38:15.166908+00:00",
+ "fetched_at": "2026-12-24T16:18:05.417295+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -73,30 +73,6 @@
    "summary": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day . Pokémon GO announced a total of 540,000 XP across 20 days. Complete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day .",
    "url": "https://leekduck.com/events/earn-xp-every-day/",
    "summary_ms": "Lengkapkan Timed Research harian dalam tab Events untuk dapatkan sehingga 27,000 XP sehari . Pokémon GO mengumumkan jumlah keseluruhan 540,000 XP sepanjang 20 hari. Selesaikan tugasan setiap hari dan tebus ganjaran sebelum 10:00 a.m. waktu tempatan keesokan harinya ."
-  },
-  {
-   "slug": "ho-oh-in-5-star-raid-battles-december-2026",
-   "name": "Ho-Oh in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-12-16T06:00:00",
-   "end": "2026-12-22T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/hooh.jpg",
-   "summary": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026. Raid bosses change at 6:00 a.m. local time. Raid Hours There will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m. local time on December 16.",
-   "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-   "summary_ms": "Ho-Oh akan berada dalam raid battle lima bintang dari 16 Disember 2026 hingga 22 Disember 2026. Raid boss bertukar pada 6:00 a.m. waktu tempatan. Raid Hours Akan ada juga Raid Hour yang menampilkan Ho-Oh dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan pada 16 Disember."
-  },
-  {
-   "slug": "mega-skarmory-in-mega-raids-december-2026",
-   "name": "Mega Skarmory in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-12-16T06:00:00",
-   "end": "2026-12-22T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
-   "summary": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
-   "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-   "summary_ms": "Mega Skarmory akan berada dalam Mega Raids dari 16 Disember 2026 jam 6 pagi hingga 22 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 pagi waktu tempatan."
   },
   {
    "slug": "winter-holiday-2026",
