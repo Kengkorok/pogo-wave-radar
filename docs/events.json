@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T09:37:39.477303+00:00",
+ "fetched_at": "2026-12-28T20:42:53.343597+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -133,18 +133,6 @@
    "summary": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news. Complete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
    "url": "https://leekduck.com/events/holiday-gift-timed-research/",
    "summary_ms": "Log masuk ke Pokémon GO pada Jumaat, December 25, 2026 , untuk menerima Holiday Gift Timed Research yang diumumkan dalam berita dalam permainan. Selesaikan penyelidikan dan tuntut ganjaran anda sebelum Isnin, December 28, 2026, pada 8:00 p.m. waktu tempatan ."
-  },
-  {
-   "slug": "chingling-hatch-day-2026",
-   "name": "Chingling Hatch Day",
-   "type": "event",
-   "start": "2026-12-26T11:00:00",
-   "end": "2026-12-26T17:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-   "summary": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling! The Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time.",
-   "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-   "summary_ms": "Hari Penetasan Chingling menampilkan lebih banyak Chingling yang menetas daripada Telur 2 km dan peluang meningkat untuk menetaskan Chingling Shiny! Acara Hari Penetasan Chingling akan berlangsung pada 26 Disember 2026 dari 11 pagi hingga 5 petang waktu tempatan."
   },
   {
    "slug": "max-mondays-2026-12-28",
