@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T12:05:10.741601+00:00",
+ "fetched_at": "2026-12-31T20:07:13.144804+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -73,78 +73,6 @@
    "summary": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day . Pokémon GO announced a total of 540,000 XP across 20 days. Complete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day .",
    "url": "https://leekduck.com/events/earn-xp-every-day/",
    "summary_ms": "Lengkapkan Timed Research harian dalam tab Events untuk dapatkan sehingga 27,000 XP sehari . Pokémon GO mengumumkan jumlah keseluruhan 540,000 XP sepanjang 20 hari. Selesaikan tugasan setiap hari dan tebus ganjaran sebelum 10:00 a.m. waktu tempatan keesokan harinya ."
-  },
-  {
-   "slug": "winter-holiday-2026",
-   "name": "Winter Holiday 2026",
-   "type": "event",
-   "start": "2026-12-22T10:00:00",
-   "end": "2026-12-28T20:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-   "summary": "Celebrate Winter Holiday with Tangela, Tangrowth, Paldean Wooper, and Clodsire wearing holiday attire! Shiny Rolycoly debuts, Mega Glalie can reach Super Max Level, and an event GO Pass offers rewards and milestone bonuses. The event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time .",
-   "url": "https://leekduck.com/events/winter-holiday-2026/",
-   "summary_ms": "Event Winter Holiday 2026 akan berlangsung dari 22 Disember hingga 28 Disember 2026. Nantikan butiran lanjut."
-  },
-  {
-   "slug": "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition",
-   "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-   "type": "go-battle-league",
-   "start": "2026-12-22T21:00:00+00:00",
-   "end": "2026-12-29T21:00:00+00:00",
-   "local_time": false,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/gobattleleague-master-key.jpg",
-   "summary": "The Master League: Mega Edition and Holiday Cup: Great League Edition will run from December 22, 2026, at 1:00 p.m. to December 29, 2026, at 1:00 p.m. PT. Trainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards). Master League: Mega Edition No CP limit. Mega-Evolved Pokémon are allowed. Holiday Cup: Great League Edition Pokémon must be at or below 1,500 CP to enter. Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible.",
-   "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-   "summary_ms": "The Master League: Mega Edition dan Holiday Cup: Great League Edition akan berlangsung dari December 22, 2026, pada 1:00 p.m. hingga December 29, 2026, pada 1:00 p.m. PT. Trainer juga akan menerima 4× Stardust daripada ganjaran kemenangan (ini tidak termasuk ganjaran akhir set). Master League: Mega Edition Tiada had CP. Pokémon Mega-Evolved dibenarkan. Holiday Cup: Great League Edition Pokémon mesti pada atau di bawah 1,500 CP untuk menyertai. Hanya Pokémon jenis Normal-, Grass-, Electric-, Flying-, Ice-, dan Ghost- sahaja yang layak."
-  },
-  {
-   "slug": "lugia-in-5-star-raid-battles-december-2026",
-   "name": "Lugia in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-12-23T06:00:00",
-   "end": "2026-12-29T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/lugia-raids.jpg",
-   "summary": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026. Raid bosses change at 6:00 a.m. local time. Raid Hours There will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m. local time on December 23.",
-   "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-   "summary_ms": "Lugia akan berada dalam raid battle bintang lima dari 23 Disember 2026 hingga 29 Disember 2026. Raid boss bertukar pada 6:00 a.m. waktu tempatan. Raid Hour Akan ada juga Raid Hour yang menampilkan Lugia dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan pada 23 Disember."
-  },
-  {
-   "slug": "mega-glalie-in-mega-raids-december-2026",
-   "name": "Mega Glalie in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-12-23T06:00:00",
-   "end": "2026-12-29T22:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/mega-default.jpg",
-   "summary": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time. Raid bosses change at 6:00 a.m. local time.",
-   "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-   "summary_ms": "Mega Glalie akan berada dalam Mega Raid dari 23 Disember 2026 jam 6 pagi hingga 29 Disember 2026 jam 10 malam waktu tempatan. Raid boss bertukar pada 6:00 pagi waktu tempatan."
-  },
-  {
-   "slug": "holiday-gift-timed-research",
-   "name": "Holiday Gift Timed Research",
-   "type": "timed-research",
-   "start": "2026-12-25T00:00:00",
-   "end": "2026-12-28T20:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/winter-timed-research.jpg",
-   "summary": "Log in to Pokémon GO on Friday, December 25, 2026 , to receive the Holiday Gift Timed Research announced in the in-game news. All five tasks are already complete. Claim the five rewards to unlock an encounter with Rolycoly. Claim all rewards by Monday, December 28, 2026, at 8:00 p.m. local time .",
-   "url": "https://leekduck.com/events/holiday-gift-timed-research/",
-   "summary_ms": "Log masuk ke Pokémon GO pada Jumaat, December 25, 2026 , untuk menerima Holiday Gift Timed Research yang diumumkan dalam berita dalam permainan. Selesaikan penyelidikan dan tuntut ganjaran anda sebelum Isnin, December 28, 2026, pada 8:00 p.m. waktu tempatan ."
-  },
-  {
-   "slug": "max-mondays-2026-12-28",
-   "name": "Dynamax Magikarp during Max Monday",
-   "type": "max-mondays",
-   "start": "2026-12-28T06:00:00",
-   "end": "2026-12-28T21:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/max-battles-kanto.jpg",
-   "summary": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027 . These Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays. Power Spots will refresh more frequently. Additional Power Spots will be active on Mondays compared to the rest of the week. Max Battles will rotate to feature different Dynamax Pokémon. On December 28, 2026 , the featured Dynamax Pokémon is Magikarp . Magikarp",
-   "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-   "summary_ms": "Dynamax Magikarp mungkin muncul dalam Max Battles dari 28 Disember 2026 hingga 3 Januari 2027 . Dynamax Pokémon ini mungkin muncul dalam Max Battles sepanjang Daydream Destinations. Max Battles akan tersedia dari 6:00 a.m. hingga 9:00 p.m. waktu tempatan pada hari Isnin. Power Spots akan dikemas kini dengan lebih kerap. Power Spots tambahan akan aktif pada hari Isnin berbanding hari-hari lain dalam minggu itu. Max Battles akan bergilir untuk menampilkan Dynamax Pokémon yang berbeza. Pada 28 Disember 2026 , Dynamax Pokémon yang ditampilkan ialah Magikarp . Magikarp"
   },
   {
    "slug": "new-years-2027",
