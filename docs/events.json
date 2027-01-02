@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:03:13.209853+00:00",
+ "fetched_at": "2027-01-01T23:59:47.650111+00:00",
  "source": "https://leekduck.com/events/",
  "events": [
   {
@@ -121,18 +121,6 @@
    "summary": "Tornadus (Therian), Thundurus (Therian), and Landorus (Therian) will be in five-star raid battles from December 30, 2026 to January 5, 2027. Raid bosses change at 6:00 a.m. local time. Raid Hours There will also be a Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) from 6:00 p.m. to 7:00 p.m. local time on December 30.",
    "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
    "summary_ms": "Tornadus (Therian), Thundurus (Therian), dan Landorus (Therian) akan muncul dalam raid battle bintang lima dari 30 Disember 2026 hingga 5 Januari 2027. Boss raid bertukar pada 6:00 a.m. waktu tempatan. Raid Hours Akan ada juga Raid Hour yang menampilkan Tornadus (Therian Forme), Thundurus (Therian Forme), dan Landorus (Therian Forme) dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan pada 30 Disember."
-  },
-  {
-   "slug": "raidhour20261230",
-   "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-12-30T18:00:00",
-   "end": "2026-12-30T19:00:00",
-   "local_time": true,
-   "img": "https://cdn.leekduck.com/cdn-cgi/image/fit=scale-down,height=95,quality=100,format=webp/assets/img/events/raidhour.jpg",
-   "summary": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids.",
-   "url": "https://leekduck.com/events/raidhour20261230/",
-   "summary_ms": "<p>Raid Hour yang menampilkan Tornadus (Therian Forme), Thundurus (Therian Forme), dan Landorus (Therian Forme) dijadualkan dari 6:00 p.m. hingga 7:00 p.m. waktu tempatan. Sepanjang jam ini, bilangan raid lima bintang akan meningkat.</p>"
   },
   {
    "slug": "pokemonspotlighthour2026-12-31",
